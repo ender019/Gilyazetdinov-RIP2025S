@@ -1,0 +1,18 @@
+spring:
+  application:
+    name: CepheidCalc
+    secret: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZSI6IkpvaG4gRG9lIiwiYWRtaW4iOnRydWUsImlhdCI6MTUxNjIzOTAyMn0.KMUFsIDTnFmyG3nMiGM6H9FNFUROf3wh7SmqJp-QV30
+
+server:
+  port: 8081
+
+logging:
+  level:
+    com.rip.cepheidcalc: debug
+
+springdoc:
+  swagger-ui:
+    enabled: true
+    path: /api/v1/calc/swagger.html
+  api-docs:
+    path: /api/v1/calc/api-docs
