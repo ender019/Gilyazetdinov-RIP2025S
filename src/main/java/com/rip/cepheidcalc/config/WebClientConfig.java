@@ -15,7 +15,7 @@ import java.util.concurrent.TimeUnit;
 
 @Configuration
 public class WebClientConfig {
-    private static final String BASE_URL = "http://localhost:8080/api/v1/cepheid_calc/";
+    private static final String BASE_URL = "http://192.168.43.245:8080/api/v1/cepheid_calc/";
     public static final int TIMEOUT = 1000;
 
     @Bean
